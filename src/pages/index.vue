@@ -15,7 +15,7 @@ const aboutTags = ref([
     rounded: "md",
   },
   {
-    title: "6+ Clients",
+    title: "7 Clients",
     rounded: "md",
   },
 ]);
@@ -320,11 +320,11 @@ const goToWatchRoute = () => {
         <div>
           <span style="color: #0571f4">Bachelor's Thesis topic</span>:
           Development of an administrative management system at the Department
-          of Culture and Fine Arts of Pursat Province <br />
+          of Culture and Fine Arts of Pursat Province. <br />
         </div>
-        <div>
+        <!-- <div>
           watch i build on my own hand <span style="color: oklch(57.7% 0.245 27.325); cursor: pointer;" @click.prevent="goToWatchRoute">collection</span>
-        </div>
+        </div> -->
         <div
           style="display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap"
         >
